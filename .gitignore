@@ -1,0 +1,14 @@
+# Fichiers et dossiers générés par Buildozer
+.buildozer/
+
+# Fichiers de sortie de la compilation (APK, AAB, etc.)
+# Le dossier 'bin' est l'endroit par défaut où Buildozer place l'APK final.
+bin/ 
+
+# Fichiers spécifiques au système d'exploitation ou aux IDE (souvent utiles en plus)
+*.pyc
+__pycache__/
+.idea/
+.vscode/
+venv/
+start_venv_and_main.ps1
